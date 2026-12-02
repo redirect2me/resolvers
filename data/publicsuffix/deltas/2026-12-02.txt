@@ -1,0 +1,14 @@
++*.loop32.app
++abasthan.app
++api.myxclade.com
++apps.aos.qa.quanticxusercontent.com
++apps.aos.quanticxusercontent.com
++artifen.site
++brainerce.app
++draftbit.dev
++draftbit.page
++ferrite.run
++flypod.page
++myxclade.com
++pdaspace.cz
++zite.so
