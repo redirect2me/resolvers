@@ -1,0 +1,12 @@
++*.strw.app
++*.xver.run
++1sol.pk
++applippli.site
++dyn.ninja
++elf.site
++hidns.cc
++lifedb.host
++mysoftr.app
+-strw.app
++visordeploy.com
++zzo.kr
