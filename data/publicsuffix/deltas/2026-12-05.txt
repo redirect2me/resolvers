@@ -1,0 +1,10 @@
++*.hercules.cloud
++bigscoots-staging.com
++c-om.kr
++c-om.us
++digicompute.dev
++framersandbox.com
++frmr.app
+-hercules-app.com
++html2site.com
++kgdrop.com
