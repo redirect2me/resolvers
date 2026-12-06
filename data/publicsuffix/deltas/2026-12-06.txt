@@ -1,0 +1,11 @@
++*.litng.ai
++cans.page
++editor-canvas-dev.weweb.app
++editor-canvas.weweb.app
++foundable.app
++nanou.page
++preview.vekrunapp.com
++production.weweb.app
++skyscribe.site
++staging.weweb.app
++suddn.page
