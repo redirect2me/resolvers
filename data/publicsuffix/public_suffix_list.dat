@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-05_15-43-10_UTC
-// COMMIT: e371ced15b1b762f8665f8c7e966cf57f8eb9819
+// VERSION: 2026-12-06_16-51-08_UTC
+// COMMIT: 52b56c3b80bff0fceb64cf36bd4686c793cf0ad7
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -13145,8 +13145,11 @@ jozi.biz
 // DNSHE : https://www.dnshe.com
 // Submitted by DNSHE Team <support@dnshe.com>
 ccwu.cc
+bot.cd
 cc.cd
+l.cd
 us.ci
+bbroot.com
 de5.net
 
 // dnsHome : https://www.dnshome.de/
