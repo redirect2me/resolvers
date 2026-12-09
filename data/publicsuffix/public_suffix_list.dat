@@ -5,8 +5,8 @@
 // Please pull this list from, and only from https://publicsuffix.org/list/public_suffix_list.dat,
 // rather than any other VCS sites. Pulling from any other URL is not guaranteed to be supported.
 
-// VERSION: 2026-12-07_19-49-44_UTC
-// COMMIT: 8b4c3bc36e0f449abc4e7fb60cd3302535f6bdca
+// VERSION: 2026-12-08_11-54-28_UTC
+// COMMIT: d5115742d9ef78a8a001a1b6f8b3daca82a58ed1
 
 // Instructions on pulling and using this list can be found at https://publicsuffix.org/list/.
 
@@ -12994,6 +12994,10 @@ craft.me
 // Submitted by Ales Krajnik <ales.krajnik@craynic.com>
 realm.cz
 
+// CTFd : https://ctfd.io/
+// Submitted by CTFd LLC Support <support@ctfd.io>
+ctfd.io
+
 // Curia : https://curiabots.com
 // Submitted by Curia <psl@crbts.app>
 crbts.app
@@ -13908,10 +13912,13 @@ e2b.app
 framer.ai
 framer.app
 frmr.app
+frmr.build
 framercanvas.com
 framersandbox.com
+frmr.link
 framer.media
 framer.photos
+frmr.run
 framer.website
 framer.wiki
 
@@ -14725,6 +14732,10 @@ co.de
 // Lambforge : https://lambforge.com
 // Submitted by Kristiyan Tachev <security@lambforge.com>
 lambforge.app
+
+// Lancert : https://lancert.dev/
+// Submitted by Luca <publicsuffixlist@lancert.dev>
+lancert.dev
 
 // Laravel Holdings, Inc. : https://laravel.com
 // Submitted by André Valentin & James Brooks <security@laravel.com>
